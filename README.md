@@ -2,4 +2,4 @@
 
 ## Getting started
 
-See the [Exerxise instructions](https://curriculum.wethinkco.de/dataengineering/de-week5/week5-exercise/).
+See the [Exercise instructions](https://curriculum.wethinkco.de/dataengineering/de-week5/week5-exercise/).
