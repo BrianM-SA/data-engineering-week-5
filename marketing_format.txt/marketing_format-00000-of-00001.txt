@@ -1,0 +1,101 @@
+User;Gender;Age;Address;Date joined
+Amy Sullivan;female;20;Westlake,OH,44145;2020-08-31
+Paige Dixon;female;43;Hicksville,NY,11801;2020-03-22
+Valeria Hamilton;female;54;Meriden,CT,6450;2020-05-28
+Justin Robinson;male;35;Auburn,NY,13021;2020-04-04
+Frederick Barnes;male;48;Ridgewood,NJ,7450;2020-05-12
+Lydia Kelly;female;38;Omaha,NE,68107;2020-04-17
+Wilson Riley;male;39;Newton,NJ,7860;2020-02-02
+Arthur Reed;male;32;Hobart,IN,46342;2020-08-01
+Preston Nelson;male;29;Long Beach,NY,11561;2020-01-25
+Haris Watson;male;29;Hamilton,OH,45011;2020-02-06
+Sam Martin;male;44;Ankeny,IA,50023;2020-04-08
+Lucy Campbell;female;24;Bolingbrook,IL,60440;2020-05-15
+Adrian Wright;male;54;Ashburn,VA,20147;2020-08-27
+Chloe Smith;female;40;Battle Ground,WA,98604;2020-04-30
+William Owens;male;20;Goshen,IN,46526;2020-07-10
+Vivian Farrell;female;42;Lincoln Park,MI,48146;2020-01-23
+Brad Hamilton;male;48;Crofton,MD,21114;2020-06-23
+Rosie Adams;female;48;New City,NY,10956;2020-01-22
+Victoria Richardson;female;47;Thibodaux,LA,70301;2020-03-12
+Michael Sullivan;male;52;Helena,MT,59601;2020-02-24
+Andrew Douglas;male;36;Staunton,VA,24401;2020-01-31
+Ted Owens;male;51;Shepherdsville,KY,40165;2020-02-29
+Sawyer Andrews;male;21;Frederick,MD,21701;2020-08-13
+Heather Russell;female;17;Chippewa Falls,WI,54729;2020-08-20
+Edith Harper;female;55;Ithaca,NY,14850;2020-03-28
+Rosie Stevens;female;42;Corpus Christi,TX,78418;2020-03-11
+Jack Richardson;male;23;Bridgeport,CT,6606;2020-07-08
+Paul Casey;male;48;Phillipsburg,NJ,8865;2020-07-07
+Eddy Reed;male;45;Elizabeth,NJ,7202;2020-02-06
+Agata Mason;female;27;Farmingdale,NY,11735;2020-05-25
+Vincent Gibson;male;34;Rolling Meadows,IL,60008;2020-06-02
+Preston Stevens;male;25;Pembroke Pines,FL,33028;2020-04-06
+Vanessa Morris;female;21;Davison,MI,48423;2020-06-17
+Alfred Russell;male;49;Summerfield,FL,34491;2020-07-08
+Julian Wright;male;31;Victoria,TX,77904;2020-08-17
+William Edwards;male;41;Summerville,SC,29483;2020-05-25
+Ashton Anderson;male;29;Council Bluffs,IA,51501;2020-08-11
+Carlos Russell;male;30;Alliance,OH,44601;2020-08-22
+Catherine Johnston;female;42;Chaska,MN,55318;2020-08-12
+Grace Robinson;female;53;Lake Mary,FL,32746;2020-01-15
+Chester Dixon;male;53;Middleton,WI,53562;2020-07-27
+Sophia Hunt;female;49;Kingston,NY,12401;2020-05-21
+Isabella Johnston;female;46;Union City,NJ,7087;2020-01-16
+Amelia Warren;female;22;Roy,UT,84067;2020-02-27
+Aldus Moore;male;55;Wooster,OH,44691;2020-03-16
+Gianna Gibson;female;42;Champaign,IL,61821;2020-07-31
+Clark West;male;50;Aberdeen,SD,57401;2020-03-21
+Roman Wells;male;36;Wantagh,NY,11793;2020-04-29
+Vanessa Davis;female;20;Colorado Springs,CO,80911;2020-05-05
+Tara Anderson;female;42;Pelham,AL,35124;2020-01-05
+Tony Wilson;male;25;Rocky Mount,NC,27804;2020-06-18
+Oliver Sullivan;male;55;Grovetown,GA,30813;2020-03-03
+Eleanor Ryan;female;25;Winchester,VA,22601;2020-08-26
+Kate Thomas;female;20;Woodstock,GA,30188;2020-03-15
+Alexia Payne;female;25;Buckeye,AZ,85326;2020-02-08
+Kirsten Edwards;female;20;Ocean Springs,MS,39564;2020-02-25
+Natalie Perkins;female;20;Ooltewah,TN,37363;2020-02-13
+Ryan Mitchell;male;38;Port Huron,MI,48060;2020-07-11
+Ellia Turner;female;33;Lemont,IL,60439;2020-06-02
+Kate Mason;female;22;Coram,NY,11727;2020-05-28
+Richard Fowler;male;37;Port Charlotte,FL,33952;2020-02-29
+Audrey Stevens;female;20;Shrewsbury,MA,1545;2020-02-03
+Deanna Williams;female;54;Indianapolis,IN,46201;2020-05-09
+Daisy Harrison;female;19;Newnan,GA,30263;2020-02-20
+Harold Robinson;male;29;Ottumwa,IA,52501;2020-02-12
+Lucia Carroll;female;25;Parlin,NJ,8859;2020-04-25
+Bruce Harris;male;45;Warren,MI,48089;2020-08-19
+Arthur Carter;male;37;Indian Trail,NC,28079;2020-02-03
+Aldus Baker;male;34;Paramus,NJ,7652;2020-06-24
+Sabrina Holmes;female;45;Blackwood,NJ,8012;2020-05-01
+Haris Hamilton;male;17;Hanover Park,IL,60133;2020-07-17
+Jordan Edwards;male;18;Barberton,OH,44203;2020-06-23
+William Tucker;male;37;Merrimack,NH,3054;2020-07-23
+Miley Stevens;female;37;Hope Mills,NC,28348;2020-05-17
+Miller Brooks;male;18;Lake Zurich,IL,60047;2020-02-29
+Kimberly Morris;female;23;Delray Beach,FL,33445;2020-02-16
+Alisa Morgan;female;25;Nottingham,MD,21236;2020-08-30
+William Richardson;male;17;Loxahatchee,FL,33470;2020-03-23
+Vanessa Richards;female;15;North Royalton,OH,44133;2020-03-19
+Kevin Kelly;male;55;Philadelphia,PA,19111;2020-03-20
+Alissa Wells;female;48;Attleboro,MA,2703;2020-05-13
+Tiana Kelley;female;16;Smyrna,GA,30080;2020-06-02
+Victor Farrell;male;45;Englishtown,NJ,7726;2020-01-16
+Kelsey West;female;35;Ellicott City,MD,21042;2020-05-23
+Daisy Perkins;female;47;Oxnard,CA,93035;2020-05-30
+Chester Johnson;male;53;Elgin,IL,60120;2020-01-10
+Fiona Walker;female;39;Eastpointe,MI,48021;2020-08-25
+Samantha Hill;female;44;Union,NJ,7083;2020-03-18
+Jack Sullivan;male;51;Allen Park,MI,48101;2020-06-04
+Frederick Phillips;male;21;Central Islip,NY,11722;2020-02-10
+Frederick Armstrong;male;36;Severna Park,MD,21146;2020-07-16
+Kelsey Brown;female;24;Goldsboro,NC,27530;2020-03-17
+Kimberly Barnes;female;49;Neptune,NJ,7753;2020-08-16
+Carina Gibson;female;29;Mays Landing,NJ,8330;2020-01-05
+Naomi Morgan;female;33;Hazleton,PA,18201;2020-06-12
+Freddie Richards;male;44;Cartersville,GA,30120;2020-04-19
+Emma Wright;female;45;Quincy,MA,2169;2020-02-02
+Natalie Ferguson;female;36;Chicago,IL,60621;2020-03-02
+Briony Carter;female;25;Ocoee,FL,34761;2020-07-02
+Rosie Williams;female;20;Brookline,MA,2446;2020-01-22
